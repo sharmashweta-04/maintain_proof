@@ -338,7 +338,7 @@ export default function App() {
   }, [logs]);
 
   return (
-    <div className={`min-h-screen ${isDark ? 'bg-slate-950 text-slate-100' : 'bg-slate-50 text-slate-800'} font-sans antialiased relative overflow-hidden select-none transition-colors duration-300`}>
+    <div className={`min-h-screen ${isDark ? 'bg-slate-950 text-slate-100' : 'bg-slate-50 text-slate-800'} font-sans antialiased relative overflow-y-auto overflow-x-hidden select-none transition-colors duration-300`}>
       
       {/* Background radial glow */}
       <div className={`absolute top-[-10%] left-[-10%] w-[60%] h-[60%] rounded-full ${isDark ? 'bg-cyan-900/10' : 'bg-cyan-500/5'} blur-[120px] pointer-events-none animate-glow-cyan`}></div>
